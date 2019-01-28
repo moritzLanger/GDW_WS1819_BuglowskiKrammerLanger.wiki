@@ -11,3 +11,16 @@ Durch den vom Benutzer angegebenen Standpunkt oder durch das vom Benutzer angege
 ![REST-Modell](https://i.imgur.com/YfmWOCx.png)
 
 Ursprünglich waren weitere URI geplant, doch aus zeitlichen Gründen wurde das Projekt auf die oben stehenden reduziert. Es waren unter anderem noch Bewertungen geplant, auf die man POST UND GET anwenden hätte sollen.
+
+
+
+__________________________________________________________________________________________________________________________
+--------------------------------------------------------------------------------------------------------------------------
+__________________________________________________________________________________________________________________________
+
+In folgenden sehen sie die alten, Artefakte der Gruppe.
+
+![Domainenmodell alt](https://i.imgur.com/KqaGTR6.png)
+![Domainenmodell alt erweitert](https://i.imgur.com/cH28VA9.png)
+![Rest alt 1](https://i.imgur.com/EvlJL4o.png)
+![REST alt 2](https://i.imgur.com/Dt7kGzW.jpg)
