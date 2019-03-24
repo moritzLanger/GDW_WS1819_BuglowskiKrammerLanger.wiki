@@ -10,6 +10,8 @@ Durch den vom Benutzer angegebenen Standpunkt oder durch das vom Benutzer angege
 
 ![REST-Modell](https://i.imgur.com/YfmWOCx.png)
 
+![Arbeitsmatrix](https://i.imgur.com/gqwtvhl.png)
+
 Ursprünglich waren weitere URI geplant, doch aus zeitlichen Gründen wurde das Projekt auf die oben stehenden reduziert. Es waren unter anderem noch Bewertungen geplant, auf die man POST UND GET anwenden hätte sollen.
 
 
