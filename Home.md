@@ -8,7 +8,7 @@ Durch den vom Benutzer angegebenen Standpunkt oder durch das vom Benutzer angege
 ![Domainenmodell](https://i.imgur.com/CLRZDJF.png)
 
 
-![REST-Modell](https://i.imgur.com/YfmWOCx.png)
+![REST-Modell](https://i.imgur.com/gW2zJzA.png)
 
 ![Arbeitsmatrix](https://i.imgur.com/gqwtvhl.png)
 
